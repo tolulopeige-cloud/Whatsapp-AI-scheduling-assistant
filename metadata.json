@@ -1,0 +1,6 @@
+{
+  "name": "WhatsApp Scheduler",
+  "description": "A full-stack AI-powered WhatsApp message scheduler with natural language chat parsing, scheduled messages CRUD, automatic retries, and audit logs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
